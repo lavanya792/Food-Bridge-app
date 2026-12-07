@@ -72,7 +72,7 @@ foodbridge/
 
 ## 🔌 API Endpoints
 
-Base URL: `https://foodapp-lavanya123-edbwb2che2bdh7hc.southeastasia-01.azurewebsites.net/api`
+Base URL: `https://phishguard-func-lavanya26.azurewebsites.net/api`
 
 | Method | Endpoint | Description |
 |---|---|---|

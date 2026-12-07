@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 const API_BASE =
-  "https://foodapp-lavanya123-edbwb2che2bdh7hc.southeastasia-01.azurewebsites.net/api";
+  "https://phishguard-func-lavanya26.azurewebsites.net/api";
 
 const CATEGORIES = ["Cooked Meal", "Raw Groceries", "Packaged Food", "Beverages", "Bakery", "Fruits & Veg", "Other"];
 const PRIORITIES = ["Low", "Medium", "High", "Urgent"];
